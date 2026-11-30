@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "label": "Made-up Indian Example 1",
+    "scamType": "KYC Update",
+    "message": "Dear Customer, your bank account will be blocked tonight at 11:30 PM because your PAN KYC is incomplete. Update immediately using http://kyc-verify-bank-in.example/update to avoid permanent freeze.",
+    "warningSigns": [
+      "Creates panic with a same-night account block deadline.",
+      "Uses an unofficial lookalike link instead of your bank's official app or domain.",
+      "Asks you to update PAN KYC through an SMS hyperlink."
+    ],
+    "safeAction": "Do not tap the link. Open your bank's official mobile app or visit your branch directly to check if any KYC update is actually needed."
+  },
+  {
+    "id": 2,
+    "label": "Made-up Indian Example 2",
+    "scamType": "Bill Payment",
+    "message": "URGENT ELECTRICITY NOTICE: Your hostel/home power supply will be disconnected in 2 hours due to unpaid last month bill. Call our officer immediately at +91-90000-00001 and download the bill update APK to pay Rs. 12.",
+    "warningSigns": [
+      "Threatens power disconnection within 2 hours to force rushed action.",
+      "Asks you to call a random personal mobile number.",
+      "Pushes an APK file download, which can install spyware or steal OTPs."
+    ],
+    "safeAction": "Never install APK files from messages. Check your electricity board's official website/app or ask your hostel warden."
+  },
+  {
+    "id": 3,
+    "label": "Made-up Indian Example 3",
+    "scamType": "Parcel Fee",
+    "message": "India Post Update: Your campus parcel IN88421099 could not be delivered due to incomplete address and unpaid customs handling fee of Rs. 49. Pay now at https://indiapost-fee-clear.example/pay within 12 hours or item will be returned.",
+    "warningSigns": [
+      "Demands a small urgent fee (Rs. 49) to trigger card/UPI credential entry.",
+      "Uses a fake domain (.example) instead of indiapost.gov.in.",
+      "Pressures you with a 12-hour return countdown."
+    ],
+    "safeAction": "Verify tracking numbers only on the official India Post or courier website. Never enter card or UPI details on unknown payment links."
+  },
+  {
+    "id": 4,
+    "label": "Made-up Indian Example 4",
+    "scamType": "Fake Job",
+    "message": "Part-time student job alert! Earn Rs. 3,000 to 5,000 per day rating maps and liking videos from your hostel room. Zero experience needed. Message our HR on Telegram and pay Rs. 499 refundable ID registration fee via UPI to start today.",
+    "warningSigns": [
+      "Promises unrealistically high daily pay for simple social media tasks.",
+      "Moves recruitment onto an unverified Telegram chat.",
+      "Demands an upfront 'refundable' registration fee via UPI."
+    ],
+    "safeAction": "Legitimate internships and jobs never ask applicants to pay a registration or security fee. Ignore and block the sender."
+  },
+  {
+    "id": 5,
+    "label": "Made-up Indian Example 5",
+    "scamType": "UPI Collect Request",
+    "message": "Congratulations! You won Rs. 12,500 Student Cashback Reward. A UPI collect request has been sent to your app. Open your UPI app, tap Approve, and enter your 6-digit UPI PIN within 10 minutes to receive the money.",
+    "warningSigns": [
+      "Claims you must enter your UPI PIN to receive prize or cashback money.",
+      "Uses a 10-minute timer to rush you into approving a collect request.",
+      "Unsolicited reward claim targeting students."
+    ],
+    "safeAction": "You never need to enter a UPI PIN to receive money. Decline any unexpected UPI collect request immediately."
+  },
+  {
+    "id": 6,
+    "label": "Made-up Indian Example 6",
+    "scamType": "Impersonation / Prize & Refund",
+    "message": "National Scholarship Desk: Your college scholarship of Rs. 35,000 is approved! Share your Aadhaar photo, bank passbook, and the 6-digit OTP sent to your phone with officer +91-91111-00002 to release funds.",
+    "warningSigns": [
+      "Impersonates a government or college scholarship desk.",
+      "Asks you to send Aadhaar/bank documents and an OTP to a personal mobile number.",
+      "Real scholarship portals never disburse funds over WhatsApp or phone OTP."
+    ],
+    "safeAction": "Never share OTPs or ID photos with unknown numbers. Check scholarship status only on the official National Scholarship Portal (scholarships.gov.in)."
+  }
+]

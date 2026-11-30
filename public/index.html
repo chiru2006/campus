@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>CampusGuard India — Student Scam &amp; Phishing Checker</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+  <link href="/css/styles.css" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/js/tailwind-config.js"></script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-16 max-w-7xl mx-auto px-margin lg:px-margin-lg flex items-center justify-between gap-space-md">
+      <div class="flex items-center gap-space-md">
+        <a class="flex items-center gap-space-sm" href="/">
+          <img alt="CampusGuard Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrATf0E3rOQnrB0EREgxqHGKIqdsKVchmDKjRZe_xP5Wv3un4dX_mZ32aflSfNHq8hORUBmJ6_gl0q1OTm3Jttcw9hcpet1jtnbbbxXRi5GiBGNLlnA_qZSprIrUHe1Kt920LTU_9aGD4gyXRQZFGhyr467SCt4a5CzSGegs_0TYbV-vmTJcy9V_SMcDHcD70vbCqq9Y_tMsuHhdUveUQ63lyygwsjTfpzLdPmZO7M5v_w"/>
+          <span class="font-headline-sm text-headline-sm text-primary tracking-tight">CampusGuard</span>
+        </a>
+        <div class="hidden sm:flex items-center px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Student Safety</div>
+      </div>
+      <nav class="hidden md:flex items-center gap-space-sm">
+        <a aria-current="page" class="px-space-md py-space-xs transition-colors bg-surface-container text-primary font-bold rounded-lg" href="/">Home</a>
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/checker">Checker</a>
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/examples">Scam Wall</a>
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/#guidelines">Guidelines</a>
+      </nav>
+      <div class="flex items-center gap-space-sm">
+        <a aria-label="Share My Scam Story" class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-secondary text-on-secondary hover:bg-primary font-label-md text-label-md shadow-sm transition-colors shrink-0" href="/stories" title="Share My Scam Story">
+          <span class="material-symbols-outlined text-[16px]">edit_note</span>
+          <span class="hidden sm:inline">Share My Scam Story</span>
+        </a>
+        <div class="flex items-center gap-space-xs bg-error-container text-on-error-container px-space-md py-1.5 rounded-full shadow-sm hover:opacity-95 transition-opacity">
+          <span class="material-symbols-outlined text-[16px]">phone_in_talk</span>
+          <span class="font-label-sm text-label-sm tracking-wide">HELPLINE:</span>
+          <a class="font-label-lg text-label-lg font-bold underline hover:text-error transition-colors" href="tel:1930">1930</a>
+          <span class="text-on-error-container/40 hidden lg:inline">|</span>
+          <a class="hidden lg:inline font-label-sm text-label-sm hover:underline" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">cybercrime.gov.in</a>
+        </div>
+        <a aria-label="Open Message Checker" class="md:hidden w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0" href="/checker">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">policy</span>
+        </a>
+        <div class="hidden md:flex w-8 h-8 rounded-full bg-primary items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">verified_user</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full pt-16 bg-surface flex-1">
+    <div class="flex flex-col w-full">
+      <!-- Top National Safety Marquee Ticker -->
+      <section class="w-full bg-surface-container py-2.5 px-margin lg:px-margin-lg">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-xs text-on-surface-variant">
+          <div class="flex items-center gap-space-xs font-label-md text-label-md">
+            <span class="inline-flex w-2 h-2 rounded-full bg-error animate-ping mr-1"></span>
+            <span class="font-bold text-primary">URGENT ADVISORY:</span>
+            <span class="line-clamp-1">Beware of bogus PMSS scholarship approval APKs circulating on Telegram and WhatsApp groups.</span>
+          </div>
+          <div class="flex items-center gap-space-sm font-label-sm text-label-sm shrink-0">
+            <span class="text-on-surface-variant/70 hidden md:inline">MHA Cyber Safety Unit Compliant</span>
+            <span class="text-on-surface-variant/40 hidden md:inline">•</span>
+            <span class="text-secondary font-bold">24x7 Assistance Available</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Hero Section -->
+      <section class="relative w-full overflow-hidden bg-gradient-to-b from-surface-container-low via-surface to-surface pt-space-xl pb-16 lg:pt-20 lg:pb-24">
+        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[340px] bg-primary-container/10 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 -right-24 w-[360px] h-[360px] bg-secondary-container/15 rounded-full blur-2xl pointer-events-none"></div>
+        <div class="relative max-w-5xl mx-auto px-margin lg:px-margin-lg flex flex-col items-center text-center">
+          <div class="inline-flex items-center gap-space-xs px-space-md py-1.5 rounded-full bg-surface-container-high text-primary shadow-sm mb-space-lg">
+            <span class="material-symbols-outlined text-[18px] text-secondary" style="font-variation-settings: 'FILL' 1;">security</span>
+            <span class="font-label-sm text-label-sm uppercase tracking-wider">Student Cyber Safety Initiative • India</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+            <span class="font-label-sm text-label-sm text-on-surface-variant">Free Academic Portal</span>
+          </div>
+          <h1 class="font-headline-xl text-headline-xl lg:text-[48px] lg:leading-[56px] text-on-background font-bold tracking-tight max-w-4xl mb-space-md">
+            Spot warning signs in <span class="text-secondary underline decoration-surface-variant decoration-4 underline-offset-8">suspicious messages</span>
+          </h1>
+          <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mb-space-xl leading-relaxed">
+            Protect your pocket money, scholarships, and student accounts. Paste WhatsApp, SMS, or Telegram alerts from fake internships, lottery claims, or bank block threats before you tap.
+          </p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-space-md w-full sm:w-auto mb-space-xl">
+            <a class="group w-full sm:w-auto flex items-center justify-center gap-space-sm px-8 py-4 rounded-xl bg-primary text-on-primary font-label-lg text-label-lg shadow-lg hover:bg-secondary hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200" href="/checker">
+              <span class="material-symbols-outlined text-[20px]">policy</span>
+              <span>Check a Message</span>
+              <span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:translate-x-1">arrow_forward</span>
+            </a>
+            <a class="w-full sm:w-auto flex items-center justify-center gap-space-sm px-6 py-4 rounded-xl bg-surface-container-high text-on-surface font-label-lg text-label-lg hover:bg-surface-variant transition-colors" href="/examples">
+              <span class="material-symbols-outlined text-[20px] text-primary">menu_book</span>
+              <span>Browse Scam Wall</span>
+            </a>
+            <a class="w-full sm:w-auto flex items-center justify-center gap-space-sm px-6 py-4 rounded-xl bg-secondary text-on-secondary font-label-lg text-label-lg shadow-md hover:bg-primary transition-colors" href="/stories">
+              <span class="material-symbols-outlined text-[20px]">edit_note</span>
+              <span>Share My Scam Story</span>
+            </a>
+          </div>
+          <div class="flex flex-wrap items-center justify-center gap-y-2 gap-x-space-lg text-on-surface-variant font-label-md text-label-md pt-space-xs">
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+              <span>Zero login credentials required</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-secondary" style="font-variation-settings: 'FILL' 1;">verified</span>
+              <span>Aligned with cybercrime.gov.in</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="material-symbols-outlined text-[16px] text-primary" style="font-variation-settings: 'FILL' 1;">speed</span>
+              <span>AI-assisted threat triage</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Illustrative Example Preview Card (Placeholder Demo Only) -->
+      <section class="w-full max-w-6xl mx-auto px-margin lg:px-margin-lg -mt-6 mb-space-xl relative z-10">
+        <div class="bg-surface-container-lowest rounded-2xl shadow-xl p-space-lg md:p-space-xl flex flex-col lg:flex-row items-center gap-gutter-lg">
+          <div class="w-full lg:w-7/12 flex flex-col gap-space-sm">
+            <div class="flex items-center justify-between pb-space-xs">
+              <div class="flex items-center gap-space-xs">
+                <span class="w-3 h-3 rounded-full bg-error"></span>
+                <span class="w-3 h-3 rounded-full bg-surface-variant"></span>
+                <span class="w-3 h-3 rounded-full bg-tertiary-fixed-dim"></span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant ml-2 font-mono">Sample Scenario • Illustrative Preview</span>
+              </div>
+              <span class="px-2 py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm font-bold uppercase tracking-wider">Example Only</span>
+            </div>
+            <div class="bg-surface-container p-space-md rounded-xl flex flex-col gap-space-xs">
+              <div class="flex items-center gap-2 text-primary font-label-sm text-label-sm">
+                <span class="material-symbols-outlined text-[16px]">domain</span>
+                <span>Mock Example: Fake Placement Cell Message</span>
+              </div>
+              <p class="font-body-md text-body-md text-on-surface leading-snug">
+                "Dear Student, your resume has been shortlisted for Google Part-time Data Reviewer role. Earn ₹3,500/day from campus hostel. Complete 3 Telegram tasks now. Pay security deposit ₹499 via UPI to release appointment letter: <span class="text-secondary underline font-mono">https://tinyurl.fwd/in-placement-portal</span>"
+              </p>
+              <div class="mt-2 pt-2 flex flex-wrap gap-2 text-on-surface-variant font-label-sm text-label-sm">
+                <span class="px-2 py-1 rounded bg-error-container/60 text-on-error-container font-bold flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">flag</span> Upfront Deposit Red Flag
+                </span>
+                <span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">link_off</span> Shortened URL Pattern
+                </span>
+                <span class="px-2 py-1 rounded bg-surface-container-high text-on-surface-variant flex items-center gap-1">
+                  <span class="material-symbols-outlined text-[14px]">payments</span> Telegram Task Lure
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="w-full lg:w-5/12 flex flex-col gap-space-md justify-between">
+            <div>
+              <div class="flex items-center gap-2 text-secondary font-label-sm text-label-sm uppercase tracking-wider mb-1 font-bold">
+                <span class="material-symbols-outlined text-[18px]">psychology</span>
+                <span>How It Works</span>
+              </div>
+              <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">How CampusGuard Protects You</h3>
+              <p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+                Paste a suspicious message into the checker to inspect urgency tactics, deceptive payment or UPI requests, fake scholarship APK lures, and unsolicited job chains.
+              </p>
+            </div>
+            <div class="bg-surface-container-low p-space-md rounded-xl flex items-center gap-space-md">
+              <div class="w-12 h-12 rounded-xl bg-primary flex items-center justify-center shrink-0 shadow-sm">
+                <span class="material-symbols-outlined text-on-primary text-[24px]">verified</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-lg text-label-lg text-on-surface">Ephemeral, Zero-Log Check</span>
+                <span class="font-body-sm text-body-sm text-on-surface-variant">Messages are analyzed on demand without accounts or database storage.</span>
+              </div>
+            </div>
+            <a class="text-center py-2.5 px-space-md rounded-lg bg-surface-container text-primary font-label-lg text-label-lg hover:bg-surface-variant transition-colors flex items-center justify-center gap-2" href="/checker">
+              <span>Try checking a message now</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_right_alt</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Student Reassurance Cards -->
+      <section class="w-full max-w-6xl mx-auto px-margin lg:px-margin-lg py-space-xl">
+        <div class="text-center max-w-2xl mx-auto mb-space-xl">
+          <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Built for Campus Life</span>
+          <h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Shielding students without red tape</h2>
+          <p class="font-body-md text-body-md text-on-surface-variant mt-2">
+            Designed from the ground up for university scholars, hostellers, and fresh campus entrants navigating digital India.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-md flex flex-col justify-between hover:shadow-lg transition-shadow duration-200">
+            <div class="flex flex-col gap-space-md">
+              <div class="w-14 h-14 rounded-2xl bg-surface-container-high flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">no_accounts</span>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Zero Private Data</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Strictly no real account numbers, OTPs, or passwords needed. CampusGuard evaluates messages ephemerally with no login and no database storage.
+                </p>
+              </div>
+            </div>
+            <div class="pt-space-lg flex items-center gap-2 text-primary font-label-sm text-label-sm font-semibold">
+              <span class="material-symbols-outlined text-[16px]">lock_reset</span>
+              <span>Stateless &amp; ephemeral evaluation</span>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-md flex flex-col justify-between hover:shadow-lg transition-shadow duration-200">
+            <div class="flex flex-col gap-space-md">
+              <div class="w-14 h-14 rounded-2xl bg-secondary-fixed flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">school</span>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Student-Targeted Scams</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Built for fake college fee notices, part-time job fraud, exam re-evaluation portals, and electricity disconnection warnings targeting dorms.
+                </p>
+              </div>
+            </div>
+            <div class="pt-space-lg flex items-center gap-2 text-secondary font-label-sm text-label-sm font-semibold">
+              <span class="material-symbols-outlined text-[16px]">local_fire_department</span>
+              <span>Focused on Indian campus patterns</span>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-2xl p-space-xl shadow-md flex flex-col justify-between hover:shadow-lg transition-shadow duration-200">
+            <div class="flex flex-col gap-space-md">
+              <div class="w-14 h-14 rounded-2xl bg-surface-variant flex items-center justify-center text-primary">
+                <span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+              </div>
+              <div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Official Indian Support</h3>
+                <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                  Direct guidance connecting you to the National Cybercrime Reporting Portal (cybercrime.gov.in) and Helpline 1930 for golden-hour fund retrieval.
+                </p>
+              </div>
+            </div>
+            <div class="pt-space-lg flex items-center gap-2 text-primary font-label-sm text-label-sm font-semibold">
+              <span class="material-symbols-outlined text-[16px]">call</span>
+              <span>Zero delay 1930 escalation paths</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Guidelines / Campus Awareness Mosaic -->
+      <section class="w-full bg-surface-container-low py-space-xl" id="guidelines">
+        <div class="max-w-6xl mx-auto px-margin lg:px-margin-lg">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+            <div class="lg:col-span-5 flex flex-col gap-space-md">
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded bg-surface-container text-primary font-label-sm text-label-sm w-fit font-bold">
+                <span class="material-symbols-outlined text-[16px]">campaign</span>
+                <span>Campus Watch Guidelines</span>
+              </div>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Stay one step ahead in hostel and lecture halls</h2>
+              <p class="font-body-md text-body-md text-on-surface-variant">
+                From Bangalore and Delhi NCR to Pune and Chennai, Indian university clusters report surging digital fraud targeting semester allowances and first-time debit card users.
+              </p>
+              <div class="flex flex-col gap-space-xs pt-2">
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface rounded-xl">
+                  <span class="material-symbols-outlined text-secondary text-[20px]">warning</span>
+                  <span class="font-body-sm text-body-sm text-on-surface font-semibold">Never enter UPI PIN to receive money (stipends/prizes).</span>
+                </div>
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface rounded-xl">
+                  <span class="material-symbols-outlined text-secondary text-[20px]">link</span>
+                  <span class="font-body-sm text-body-sm text-on-surface font-semibold">Verify domains ending in .ac.in or .gov.in directly.</span>
+                </div>
+                <div class="flex items-center gap-space-sm p-space-sm bg-surface rounded-xl">
+                  <span class="material-symbols-outlined text-secondary text-[20px]">share</span>
+                  <span class="font-body-sm text-body-sm text-on-surface font-semibold">Flag suspicious class group forwarded links instantly.</span>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-7 grid grid-cols-2 gap-space-md">
+              <div class="flex flex-col gap-space-md">
+                <div class="overflow-hidden rounded-2xl shadow-md h-56 relative group">
+                  <img alt="Students in library" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDELpx9DlNprVMaKX840t9n3Mp3T4dWay6DuqrNGe2qrrbKjuN4EieT7JdQtcZeFY_isftmYPZF3ffDvscLeE7bTAKiFg5Nr4f0-1itC2rE2NRHpRr9nM54Jd5frBzUoBbs4hRc4uBwbJOK5SrAh0OkWjuNxj9lRM0b1HFc-9n5K_8c7BRXt2daICiFsS3SfEzMF__z9LNkwusb4sbuHK8WG6TtrhREmmreJeCLlKve"/>
+                  <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-primary/90 to-transparent p-space-md">
+                    <span class="font-label-sm text-label-sm text-on-primary uppercase font-bold tracking-wider">Peer Vigilance</span>
+                    <p class="font-body-sm text-body-sm text-on-primary line-clamp-1">Campus study groups sharing alert verifications</p>
+                  </div>
+                </div>
+                <div class="bg-surface p-space-md rounded-2xl shadow-sm flex flex-col gap-1">
+                  <span class="font-headline-sm text-headline-sm text-secondary font-bold">1930</span>
+                  <span class="font-label-md text-label-md text-on-surface font-bold">Citizen Financial Fraud Helpline</span>
+                  <span class="font-body-sm text-body-sm text-on-surface-variant">Toll-free emergency contact operated by Ministry of Home Affairs</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-space-md pt-6">
+                <div class="bg-primary text-on-primary p-space-md rounded-2xl shadow-md flex flex-col gap-2">
+                  <div class="flex items-center justify-between">
+                    <span class="material-symbols-outlined text-[24px] text-tertiary-fixed">shield_lock</span>
+                    <span class="font-label-sm text-label-sm bg-primary-container px-2 py-0.5 rounded text-on-primary-container">24x7</span>
+                  </div>
+                  <span class="font-headline-sm text-headline-sm">Golden Hour Protocol</span>
+                  <p class="font-body-sm text-body-sm text-on-primary-container">Reporting immediately after an illicit debit helps freeze funds in transit.</p>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-md h-64 relative group">
+                  <img alt="Student checking message" class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANJA44xzUQ_iHxaVigVTVjcyhG0Apl7c4UC_E1BrAg93eVGT5dDxPpEVrXVSTJwM7Zh830LcDSYFS8Ls4pU8URtC18BeWXaihz-oadtQznCQUpxmIb6OQpBAtKDv2IoacMC1N2fFMLb8Tj7SVFuIjFCNqvtqz0KGZChIGmDPv4M2EdZdX7LYCi5nrD0815M8hobtpN3cbJlfvTYVZc9kznCjISmcbYFmiXrj4TFjDa"/>
+                  <div class="absolute bottom-0 inset-x-0 bg-gradient-to-t from-primary/90 to-transparent p-space-md">
+                    <span class="font-label-sm text-label-sm text-on-primary uppercase font-bold tracking-wider">Instant Verification</span>
+                    <p class="font-body-sm text-body-sm text-on-primary line-clamp-1">Verify suspicious SMS before clicking</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Emergency Helpline Banner -->
+      <section class="w-full max-w-6xl mx-auto px-margin lg:px-margin-lg py-space-xl">
+        <div class="bg-primary-container text-on-primary rounded-3xl p-space-lg lg:p-space-xl shadow-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-gutter-lg">
+          <div class="absolute -right-16 -bottom-16 w-64 h-64 bg-secondary-container/20 rounded-full blur-2xl pointer-events-none"></div>
+          <div class="flex items-start gap-space-md z-10">
+            <div class="w-14 h-14 rounded-2xl bg-error flex items-center justify-center shrink-0 shadow-lg text-on-error">
+              <span class="material-symbols-outlined text-[32px]">e911_emergency</span>
+            </div>
+            <div class="flex flex-col gap-1 max-w-xl">
+              <div class="flex items-center gap-2">
+                <span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm uppercase font-bold tracking-wider">Emergency Protocol</span>
+                <span class="font-label-sm text-label-sm text-on-primary-container">Immediate Escalation</span>
+              </div>
+              <h3 class="font-headline-md text-headline-md font-bold text-on-primary">
+                Received a fraud request or lost money?
+              </h3>
+              <p class="font-body-md text-body-md text-on-primary-container">
+                Do not delete the message or transaction screenshot. Call <span class="text-on-primary font-bold underline">1930</span> immediately or register your complaint at the National Cybercrime Portal within the Golden Hour to freeze money in transit.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row md:flex-col lg:flex-row items-center gap-space-sm shrink-0 w-full md:w-auto z-10">
+            <a class="w-full sm:w-auto flex items-center justify-center gap-space-sm px-6 py-3.5 rounded-xl bg-error text-on-error font-label-lg text-label-lg shadow-md hover:bg-error/90 active:scale-95 transition-all" href="tel:1930">
+              <span class="material-symbols-outlined text-[20px]">phone_in_talk</span>
+              <span>Call 1930 Toll-Free</span>
+            </a>
+            <a class="w-full sm:w-auto flex items-center justify-center gap-space-sm px-5 py-3.5 rounded-xl bg-surface-container-high/20 hover:bg-surface-container-high/30 text-on-primary font-label-lg text-label-lg transition-colors" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">
+              <span>cybercrime.gov.in</span>
+              <span class="material-symbols-outlined text-[16px]">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Public Scam Trends Section -->
+      <section class="w-full max-w-6xl mx-auto px-margin lg:px-margin-lg pb-space-xl" id="scam-trends">
+        <div class="bg-surface-container-lowest rounded-2xl p-space-lg lg:p-space-xl shadow-md border border-outline-variant/40">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm mb-space-md">
+            <div>
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded bg-surface-container text-primary font-label-sm text-label-sm uppercase tracking-wider font-bold mb-1">
+                <span class="material-symbols-outlined text-[15px]">trending_up</span>
+                <span>Public Aggregate Counts</span>
+              </div>
+              <h2 class="font-headline-md text-headline-md text-on-surface font-bold">Scam Trends</h2>
+              <p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+                Based on checks on this site. AI can be wrong. Counts reset on restart.
+              </p>
+            </div>
+            <a class="inline-flex items-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-high transition-colors w-fit" href="/examples">
+              <span>Open Scam Wall</span>
+              <span class="material-symbols-outlined text-[16px]">menu_book</span>
+            </a>
+          </div>
+          <div class="hidden bg-error-container text-on-error-container rounded-lg p-space-sm mb-space-md font-body-sm text-body-sm" id="scam-trends-error">
+            Unable to load Scam Trends right now.
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm" id="scam-trends-list"></div>
+        </div>
+      </section>
+
+      <!-- Planned: Report to our team (Static Info Card Only) -->
+      <section class="w-full max-w-6xl mx-auto px-margin lg:px-margin-lg pb-space-xl">
+        <div class="bg-surface-container-lowest rounded-2xl p-space-lg shadow-sm border border-outline-variant/50 flex items-start gap-space-md">
+          <div class="w-12 h-12 rounded-xl bg-surface-container-high text-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[24px]">outgoing_mail</span>
+          </div>
+          <div class="flex flex-col gap-1">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-surface-container text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider font-bold">Roadmap Notice</span>
+            </div>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Planned: Report to our team</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+              In future, users may share scam messages with consent after removing personal details. If you lost money or shared bank details, contact your bank and report to 1930 or cybercrime.gov.in now.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion -->
+      <section class="w-full max-w-4xl mx-auto px-margin lg:px-margin-lg pb-space-xl">
+        <div class="text-center mb-space-lg">
+          <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-bold">Frequently Asked</span>
+          <h3 class="font-headline-md text-headline-md text-on-surface mt-1">Common Campus Phishing Questions</h3>
+        </div>
+        <div class="flex flex-col gap-space-sm" id="faq-container">
+          <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all">
+            <button class="w-full flex items-center justify-between text-left gap-space-md focus:outline-none" onclick="toggleFaq(this)" type="button">
+              <span class="font-label-lg text-label-lg text-on-surface">Can someone withdraw money from my account simply by sending me money via UPI?</span>
+              <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="hidden pt-space-sm font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              No. Receiving funds never requires entering your UPI PIN, scanning a QR code, or clicking an approval notification. If anyone claims you must enter a PIN to receive a scholarship credit or stipend, it is an active scam attempt.
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all">
+            <button class="w-full flex items-center justify-between text-left gap-space-md focus:outline-none" onclick="toggleFaq(this)" type="button">
+              <span class="font-label-lg text-label-lg text-on-surface">Is my personal chat or message saved when I use CampusGuard?</span>
+              <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="hidden pt-space-sm font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              No. CampusGuard does not use logins or a database and does not log your message text. Submitted text is only evaluated for the current check and never stored.
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm transition-all">
+            <button class="w-full flex items-center justify-between text-left gap-space-md focus:outline-none" onclick="toggleFaq(this)" type="button">
+              <span class="font-label-lg text-label-lg text-on-surface">What should I do if my college hostel's electricity threat SMS has an APK link?</span>
+              <span class="material-symbols-outlined text-on-surface-variant transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="hidden pt-space-sm font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+              Never download or install .apk files received via SMS or WhatsApp. Electricity boards (like BESCOM, TANGEDCO, Tata Power, etc.) never distribute billing updates through unofficial messaging channels. Always verify with your college warden or estate office directly.
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="w-full bg-surface-container-low pt-space-xl pb-space-lg">
+    <div class="max-w-7xl mx-auto px-margin lg:px-margin-lg">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg pb-space-lg">
+        <div class="flex flex-col gap-space-xs">
+          <div class="flex items-center gap-space-xs text-primary">
+            <span class="material-symbols-outlined text-[20px]">verified_user</span>
+            <span class="font-headline-sm text-headline-sm">CampusGuard India</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">An academic safety initiative empowering college and university students with instant phishing detection, scam awareness, and rapid incident response protocols.</p>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <span class="font-label-lg text-label-lg text-on-surface">Student Cyber Safety Tips</span>
+          <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+            <li>• Never share UPI PINs or OTPs for internship stipends or fee concessions.</li>
+            <li>• Verify campus noticeboards before clicking SMS exam portal links.</li>
+            <li>• Report identity impersonation immediately to campus nodal grievance officers.</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <span class="font-label-lg text-label-lg text-on-surface">Official Portals &amp; Aid</span>
+          <div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+            <p>National Cyber Fraud Reporting: <strong class="text-on-surface">1930</strong></p>
+            <p>Citizen Portal: <a class="text-secondary underline hover:text-primary transition-colors" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">cybercrime.gov.in</a></p>
+            <p>Computer Emergency Response Team: <span class="text-on-surface">cert-in.org.in</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm text-center md:text-left">
+        <p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 CampusGuard India. Non-commercial public education initiative. No credentials or user logs collected.</p>
+        <div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+          <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-tertiary-container">gpp_good</span> Free Student Utility</span>
+          <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">lock</span> Zero-Log Architecture</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/trends.js"></script>
+  <script>
+    function toggleFaq(button) {
+      const content = button.nextElementSibling;
+      const icon = button.querySelector('.material-symbols-outlined');
+      const isHidden = content.classList.contains('hidden');
+
+      document.querySelectorAll('#faq-container > div > div').forEach((el) => el.classList.add('hidden'));
+      document.querySelectorAll('#faq-container .material-symbols-outlined').forEach((el) => {
+        el.style.transform = 'rotate(0deg)';
+      });
+
+      if (isHidden) {
+        content.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+      }
+    }
+  </script>
+</body>
+</html>

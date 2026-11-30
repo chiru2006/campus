@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>Message Checker — CampusGuard India</title>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Plus+Jakarta+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+  <link href="/css/styles.css" rel="stylesheet"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="/js/tailwind-config.js"></script>
+</head>
+<body class="bg-surface font-body-md text-on-surface antialiased min-h-screen flex flex-col justify-between">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
+    <div class="h-16 max-w-7xl mx-auto px-margin lg:px-margin-lg flex items-center justify-between gap-space-md">
+      <div class="flex items-center gap-space-md">
+        <a class="flex items-center gap-space-sm" href="/">
+          <img alt="CampusGuard Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrATf0E3rOQnrB0EREgxqHGKIqdsKVchmDKjRZe_xP5Wv3un4dX_mZ32aflSfNHq8hORUBmJ6_gl0q1OTm3Jttcw9hcpet1jtnbbbxXRi5GiBGNLlnA_qZSprIrUHe1Kt920LTU_9aGD4gyXRQZFGhyr467SCt4a5CzSGegs_0TYbV-vmTJcy9V_SMcDHcD70vbCqq9Y_tMsuHhdUveUQ63lyygwsjTfpzLdPmZO7M5v_w"/>
+          <span class="font-headline-sm text-headline-sm text-primary tracking-tight">CampusGuard</span>
+        </a>
+        <div class="hidden sm:flex items-center px-space-xs py-0.5 rounded bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">Student Safety</div>
+      </div>
+      <nav class="hidden md:flex items-center gap-space-sm">
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/">Home</a>
+        <a aria-current="page" class="px-space-md py-space-xs transition-colors bg-surface-container text-primary font-bold rounded-lg" href="/checker">Checker</a>
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/examples">Scam Wall</a>
+        <a class="px-space-md py-space-xs rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface hover:bg-surface-container-low transition-colors" href="/#guidelines">Guidelines</a>
+      </nav>
+      <div class="flex items-center gap-space-sm">
+        <a aria-label="Share My Scam Story" class="inline-flex items-center gap-1.5 px-space-md py-1.5 rounded-lg bg-secondary text-on-secondary hover:bg-primary font-label-md text-label-md shadow-sm transition-colors shrink-0" href="/stories" title="Share My Scam Story">
+          <span class="material-symbols-outlined text-[16px]">edit_note</span>
+          <span class="hidden sm:inline">Share My Scam Story</span>
+        </a>
+        <div class="flex items-center gap-space-xs bg-error-container text-on-error-container px-space-md py-1.5 rounded-full shadow-sm hover:opacity-95 transition-opacity">
+          <span class="material-symbols-outlined text-[16px]">phone_in_talk</span>
+          <span class="font-label-sm text-label-sm tracking-wide">HELPLINE:</span>
+          <a class="font-label-lg text-label-lg font-bold underline hover:text-error transition-colors" href="tel:1930">1930</a>
+          <span class="text-on-error-container/40 hidden lg:inline">|</span>
+          <a class="hidden lg:inline font-label-sm text-label-sm hover:underline" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">cybercrime.gov.in</a>
+        </div>
+        <div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-on-primary text-[18px]">verified_user</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="w-full pt-16 bg-surface flex-1">
+    <div class="flex flex-col w-full">
+      <div class="w-full max-w-7xl mx-auto px-margin lg:px-margin-lg py-space-md lg:py-space-xl">
+        <!-- Top Action & Meta Bar -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm mb-space-md">
+          <a class="inline-flex items-center gap-space-xs font-label-lg text-label-lg text-primary hover:text-secondary transition-colors group w-fit" href="/">
+            <span class="material-symbols-outlined text-[20px] transition-transform group-hover:-translate-x-1">arrow_back</span>
+            <span>Back to Home</span>
+          </a>
+          <div class="flex items-center gap-2 text-on-surface-variant font-label-sm text-label-sm bg-surface-container px-3 py-1 rounded-full w-fit">
+            <span class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></span>
+            <span>Academic Shield Active • Stateless Check</span>
+          </div>
+        </div>
+
+        <!-- Main Workspace Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+          <!-- Primary Inspection Container (7 Cols) -->
+          <div class="lg:col-span-7 flex flex-col gap-space-lg">
+            <div class="flex flex-col gap-space-xs">
+              <div class="inline-flex items-center gap-2 font-label-md text-label-md text-secondary uppercase tracking-widest">
+                <span class="material-symbols-outlined text-[16px]">policy</span>
+                <span>Intelligent Threat Diagnostic</span>
+              </div>
+              <h1 class="font-headline-lg text-headline-lg text-on-surface font-extrabold tracking-tight">
+                Check a Suspicious Message
+              </h1>
+              <p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                Paste an SMS, WhatsApp forward, or email you received to detect deceptive patterns, spoofed institutional domains, or unauthorized payment links.
+              </p>
+            </div>
+
+            <!-- Safe Usage Protocol Callout -->
+            <div class="bg-surface-container-high rounded-xl p-space-md shadow-sm relative overflow-hidden">
+              <div class="absolute -right-6 -bottom-6 w-24 h-24 bg-secondary-container/10 rounded-full blur-xl pointer-events-none"></div>
+              <div class="flex items-start gap-space-sm">
+                <div class="w-10 h-10 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+                  <span class="material-symbols-outlined text-[24px]">verified_user</span>
+                </div>
+                <div class="flex flex-col gap-0.5">
+                  <div class="flex items-center gap-1.5 font-label-lg text-label-lg text-primary">
+                    <span>Safe Usage Protocol</span>
+                    <span class="material-symbols-outlined text-amber-500 text-[18px]">warning</span>
+                  </div>
+                  <p class="font-body-sm text-body-sm text-on-surface font-medium">
+                    Use made-up or redacted messages only. Do not enter real bank details, OTPs, Aadhaar numbers, or passwords.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Sample Message Quick-Fill Section -->
+            <div class="flex flex-col gap-space-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label-md text-label-md text-on-surface font-semibold tracking-wide">
+                  Try a made-up Indian sample message or a normal message:
+                </span>
+                <span class="hidden sm:inline-block font-label-sm text-label-sm text-on-surface-variant">Click to load</span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="1" id="sample-btn-1" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-bold text-[10px] shrink-0">1</span>
+                  <span class="truncate">Bank KYC</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="2" id="sample-btn-2" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary font-bold flex items-center justify-center text-[10px] shrink-0">2</span>
+                  <span class="truncate">Electricity Bill</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="3" id="sample-btn-3" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-bold text-[10px] shrink-0">3</span>
+                  <span class="truncate">Parcel Fee</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="4" id="sample-btn-4" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-bold text-[10px] shrink-0">4</span>
+                  <span class="truncate">Fake Job</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="5" id="sample-btn-5" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-bold text-[10px] shrink-0">5</span>
+                  <span class="truncate">UPI Request</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+                <button class="sample-pill flex items-center gap-2 px-space-md py-2 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high active:scale-95 transition-all text-left font-label-md text-label-md shadow-sm" data-sample="6" id="sample-btn-6" type="button">
+                  <span class="w-5 h-5 rounded-full bg-surface-container-lowest text-tertiary-container flex items-center justify-center font-bold text-[10px] shrink-0">6</span>
+                  <span class="truncate">Normal Message</span>
+                  <span class="material-symbols-outlined text-[16px] text-on-surface-variant ml-auto shrink-0">north_east</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Screenshot Upload Option -->
+            <div class="bg-surface-container-low rounded-xl p-space-md border border-dashed border-outline-variant flex flex-col gap-space-sm" id="screenshot-upload-box">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm">
+                <div class="flex items-start gap-space-sm">
+                  <div class="w-9 h-9 rounded-lg bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+                    <span class="material-symbols-outlined text-[20px]">add_photo_alternate</span>
+                  </div>
+                  <div class="flex flex-col">
+                    <span class="font-label-lg text-label-lg text-on-surface">Upload a Screenshot</span>
+                    <span class="font-body-sm text-body-sm text-on-surface-variant">
+                      PNG or JPG, max 4 MB. Gemini reads the text so you can edit it before checking.
+                    </span>
+                  </div>
+                </div>
+                <label class="inline-flex items-center justify-center gap-1.5 px-space-md py-2 rounded-lg bg-surface-container-lowest text-primary hover:bg-surface-container-high font-label-md text-label-md shadow-sm transition-colors cursor-pointer shrink-0" for="screenshot-input" id="screenshot-upload-label">
+                  <span class="material-symbols-outlined text-[18px]" id="screenshot-upload-icon">upload_file</span>
+                  <span id="screenshot-upload-text">Choose Screenshot</span>
+                </label>
+                <input accept="image/png,image/jpeg,.png,.jpg,.jpeg" class="sr-only" id="screenshot-input" type="file"/>
+              </div>
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-1 border-t border-outline-variant/40">
+                <span class="inline-flex items-center gap-1.5 font-label-sm text-label-sm text-amber-800">
+                  <span class="material-symbols-outlined text-[15px] text-amber-600">warning</span>
+                  <span>Use screenshots without personal details.</span>
+                </span>
+                <span class="font-label-sm text-label-sm text-on-surface-variant hidden" id="screenshot-status-text"></span>
+              </div>
+            </div>
+
+            <!-- Analyzer Input Area Surface -->
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-md flex flex-col gap-space-sm relative">
+              <div class="flex items-center justify-between pb-1">
+                <label class="font-label-lg text-label-lg text-on-surface flex items-center gap-2" for="message-input">
+                  <span class="material-symbols-outlined text-secondary text-[20px]">sms</span>
+                  <span>Message Payload</span>
+                </label>
+                <div class="flex items-center gap-2">
+                  <button class="inline-flex items-center gap-1 font-label-sm text-label-sm text-secondary hover:text-primary transition-colors bg-surface-container px-2.5 py-1 rounded" id="paste-btn" type="button">
+                    <span class="material-symbols-outlined text-[14px]">content_paste</span>
+                    <span>Paste Clipboard</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="relative w-full">
+                <textarea class="w-full p-space-md rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-on-surface-variant/60 focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-secondary transition-all resize-none" id="message-input" maxlength="3000" placeholder="Paste your suspicious SMS, WhatsApp message, or email text here... (e.g., 'Dear customer, your account will be suspended today. Click here to verify KYC immediately...')" rows="6"></textarea>
+              </div>
+
+              <div class="flex items-center justify-between text-on-surface-variant pt-1">
+                <div class="flex items-center gap-2 font-label-sm text-label-sm">
+                  <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container text-on-surface-variant font-semibold uppercase tracking-wider text-[10px]" id="input-status-chip">
+                    <span class="material-symbols-outlined text-[12px]">edit_note</span>
+                    <span>Ready for Check</span>
+                  </span>
+                </div>
+                <span class="font-label-sm text-label-sm font-semibold text-on-surface-variant" id="char-counter">
+                  0 / 3000 characters
+                </span>
+              </div>
+
+              <!-- Extraction Info Banner (hidden by default) -->
+              <div class="hidden bg-secondary-fixed text-on-secondary-fixed rounded-lg p-space-sm flex items-start gap-2 font-body-sm text-body-sm" id="extract-banner" role="status">
+                <span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5">text_snippet</span>
+                <span id="extract-banner-text">Text extracted from screenshot. Review or edit above, then click Check Message.</span>
+              </div>
+
+              <!-- Error Banner (hidden by default) -->
+              <div class="hidden bg-error-container text-on-error-container rounded-lg p-space-sm flex items-start gap-2 font-body-sm text-body-sm" id="error-banner" role="alert">
+                <span class="material-symbols-outlined text-[18px] shrink-0 mt-0.5">error</span>
+                <span id="error-banner-text">Unable to check message.</span>
+              </div>
+
+              <div class="pt-space-sm flex flex-col-reverse sm:flex-row sm:items-center justify-between gap-space-md">
+                <div class="flex items-center gap-space-sm">
+                  <a class="px-space-md py-2.5 rounded-lg bg-surface-container text-on-surface hover:bg-surface-container-high font-label-lg text-label-lg transition-colors text-center inline-flex items-center justify-center gap-1.5" href="/">
+                    <span>Back to Home</span>
+                  </a>
+                  <button class="px-space-md py-2.5 rounded-lg bg-transparent text-on-surface-variant hover:text-error hover:bg-error-container/20 font-label-lg text-label-lg transition-colors flex items-center justify-center gap-1" id="clear-btn" type="button">
+                    <span class="material-symbols-outlined text-[18px]">clear_all</span>
+                    <span>Clear</span>
+                  </button>
+                </div>
+                <button class="px-space-lg py-3 rounded-lg bg-primary hover:bg-secondary active:scale-[0.99] text-on-primary font-label-lg text-label-lg shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-60 disabled:cursor-not-allowed" id="analyze-cta" type="button">
+                  <span class="material-symbols-outlined text-[20px]" id="cta-icon">manage_search</span>
+                  <span id="cta-text">Check Message</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Reassurance & Confidentiality Note -->
+            <div class="flex items-center justify-center gap-2 py-1 text-center text-on-surface-variant">
+              <span class="material-symbols-outlined text-[18px] text-tertiary-container">lock</span>
+              <p class="font-label-sm text-label-sm">
+                No login required • No database • Message text is never logged
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Guidance & Institutional Protocol Drawer (5 Cols) -->
+          <div class="lg:col-span-5 flex flex-col gap-space-lg">
+            <div class="bg-surface-container-lowest rounded-xl shadow-md overflow-hidden flex flex-col">
+              <div class="relative h-44 w-full bg-surface-container-high overflow-hidden">
+                <img alt="University campus" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACS0oK0BqOO1A9PhJbIgoFfLVg7t5ByXGBzama046CKuoYt5xud-JBeFzoSwYPRIZM8Au3OtcG2JLZQUIBltQ0qsBPsgPQwzZGX2gquG2j-NNJeyteyyvuYDF8gBFT7JtzBHY92vmA19g3mSgGIJ9kqPxO5bVfbOBt4WhwGqDBXDW-2ORENSUaS8uncY1lwMh2GBinGGB6wDDFJ5d7_Jo7QOf6qbaVgit8leP364h7"/>
+                <div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-on-surface/20 to-transparent flex items-end p-space-md">
+                  <div class="flex flex-col text-on-primary">
+                    <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary-fixed">Campus Security Bulletin</span>
+                    <span class="font-headline-sm text-headline-sm font-bold">Monsoon Semester Advisory</span>
+                  </div>
+                </div>
+              </div>
+              <div class="p-space-md flex flex-col gap-space-sm">
+                <p class="font-body-sm text-body-sm text-on-surface-variant">
+                  Watch out for fake internship fee requests, unauthorized exam re-evaluation portals, and urgent KYC suspension links targeting students.
+                </p>
+                <div class="flex items-center justify-between pt-1">
+                  <span class="font-label-sm text-label-sm text-secondary font-semibold">Active alert for UGC / AICTE campuses</span>
+                  <span class="material-symbols-outlined text-[18px] text-secondary">shield</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-surface-container-low rounded-xl p-space-md shadow-sm flex flex-col gap-space-sm">
+              <div class="flex items-center gap-2 pb-1">
+                <span class="material-symbols-outlined text-[20px] text-primary">fact_check</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface">Red Flag Checklist</h3>
+              </div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">
+                Legitimate Indian banks, telecom providers, and university registrars follow strict communication protocols:
+              </p>
+              <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface pt-1">
+                <li class="flex items-start gap-2 bg-surface-container-lowest p-2 rounded-lg">
+                  <span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">cancel</span>
+                  <span>Banks <strong>never</strong> ask for KYC document updates via external bit.ly or tinyurl SMS links.</span>
+                </li>
+                <li class="flex items-start gap-2 bg-surface-container-lowest p-2 rounded-lg">
+                  <span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">cancel</span>
+                  <span>No corporate internship requires you to deposit a "refundable device security deposit".</span>
+                </li>
+                <li class="flex items-start gap-2 bg-surface-container-lowest p-2 rounded-lg">
+                  <span class="material-symbols-outlined text-error text-[18px] shrink-0 mt-0.5">cancel</span>
+                  <span>Government scholarship disbursals never demand payment of processing fees or UPI PIN entry.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bg-surface-container-high rounded-xl p-space-md flex flex-col gap-space-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-label-md text-label-md text-on-surface font-bold uppercase tracking-wider">Official Escalation Node</span>
+                <span class="material-symbols-outlined text-primary text-[20px]">account_balance</span>
+              </div>
+              <p class="font-body-sm text-body-sm text-on-surface-variant">
+                Lost financial assets to a digital scam in the last 2 hours? The Ministry of Home Affairs (MHA) "Golden Hour" system can freeze fraudulent recipient accounts before cash-out.
+              </p>
+              <div class="pt-2 flex items-center gap-space-sm">
+                <div class="w-full bg-surface-container-lowest px-3 py-2 rounded-lg flex items-center justify-between shadow-sm">
+                  <span class="font-label-md text-label-md text-on-surface">Emergency Response</span>
+                  <a class="font-headline-sm text-headline-sm text-primary font-bold" href="tel:1930">1930</a>
+                </div>
+                <a class="px-3 py-2.5 rounded-lg bg-surface-container text-primary font-label-md text-label-md hover:bg-surface-container-highest transition-colors whitespace-nowrap" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">
+                  Gov Portal
+                </a>
+              </div>
+            </div>
+
+            <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm flex items-center gap-space-md">
+              <div class="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-surface-container-high">
+                <img alt="Student checking phone in library" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2vkVD8iZW2t4STGwimFlEjEfDVB9YrelS6XlENla-kWFFh5-QeJJcShkcoDR0J-CLrJzLempuh12AzjKVYy7RaTFCKhMgGqA_OtJWHddBwbEERIH2ie0cS0xR0Q_AiaGmR2uMbOnG7RxQ7jKrh_th6J1FVyC6EVKpcfEGTH5Ipxk76ttAiJeVrzmT9B8hCOgpAfnB4c5ZMchS98RFPlz0_HJmN_AaaYAsjfBMizIG"/>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-label-sm text-label-sm text-on-surface-variant">Campus Ambassador Tip</span>
+                <p class="font-body-sm text-body-sm text-on-surface italic">
+                  "Always cross-check exam portal messages with your department HOD notice board before entering your PRN or roll number."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="w-full bg-surface-container-low pt-space-xl pb-space-lg">
+    <div class="max-w-7xl mx-auto px-margin lg:px-margin-lg">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg pb-space-lg">
+        <div class="flex flex-col gap-space-xs">
+          <div class="flex items-center gap-space-xs text-primary">
+            <span class="material-symbols-outlined text-[20px]">verified_user</span>
+            <span class="font-headline-sm text-headline-sm">CampusGuard India</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">An academic safety initiative empowering college and university students with instant phishing detection, scam awareness, and rapid incident response protocols.</p>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <span class="font-label-lg text-label-lg text-on-surface">Student Cyber Safety Tips</span>
+          <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+            <li>• Never share UPI PINs or OTPs for internship stipends or fee concessions.</li>
+            <li>• Verify campus noticeboards before clicking SMS exam portal links.</li>
+            <li>• Report identity impersonation immediately to campus nodal grievance officers.</li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-space-xs">
+          <span class="font-label-lg text-label-lg text-on-surface">Official Portals &amp; Aid</span>
+          <div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
+            <p>National Cyber Fraud Reporting: <strong class="text-on-surface">1930</strong></p>
+            <p>Citizen Portal: <a class="text-secondary underline hover:text-primary transition-colors" href="https://cybercrime.gov.in" rel="noopener noreferrer" target="_blank">cybercrime.gov.in</a></p>
+            <p>Computer Emergency Response Team: <span class="text-on-surface">cert-in.org.in</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-sm text-center md:text-left">
+        <p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 CampusGuard India. Non-commercial public education initiative. No credentials or user logs collected.</p>
+        <div class="flex items-center gap-space-md font-label-sm text-label-sm text-on-surface-variant">
+          <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-tertiary-container">gpp_good</span> Free Student Utility</span>
+          <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px] text-secondary">lock</span> Zero-Log Architecture</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/checker.js"></script>
+</body>
+</html>
